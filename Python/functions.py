@@ -1,4 +1,4 @@
 def good():
-    print(f"Good morning")
+    print("Good morning")
 
 good()
